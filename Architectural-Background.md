@@ -16,7 +16,7 @@ The following constraints have been placed on the system
 | Quality | Note |
 |---------|------|
 | Scalability | It is anticipated that multiple groups at CCFE will each need a copy of the system to manage data operations. |
-| Security | The DITTO system will access STFC's S3 interface using access tokens: these must be kept secure. It may also be necessary to ensure that only authorised users can trigger a manual replication task. |
+| Security | The DITTO system will access IRIS's S3 interface using access tokens: these must be kept secure. It may also be necessary to ensure that only authorised users can trigger a manual replication task. |
 | Testability | Given the system will have a number of different components it is important to ensure that each is independently testable to ensure that developers can work independently. |
 | Usability | While the DITTO is a predominantly automated system, it is important that the user experience when using the mounted file share is considered when designing the other parts of the system. |
 | Maintainability | It is hoped that this system will be continually developed and maintained over a period of time. Given this, it is important that the code is developed to all of the appropriate coding standards and that ease of maintenance is considered during development. For example, deployments should be scripted to ensure that configuring system instance is quick. |
