@@ -1,7 +1,5 @@
 # DITTO Architectural Background
 
-# DMS Architectural Background
-
 ## Architectural Constraints
 
 The following constraints have been placed on the system
