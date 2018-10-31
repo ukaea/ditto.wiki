@@ -3,5 +3,6 @@
 - [Architectural Background](Architectural-Background)
 - [Setting up a Development Environment](DevEnvSetUp)
 - [Testing Strategy](Testing-Strategy)
+- [Deployment](Deployment)
 - [Maintenance](Maintenance)
 - [Troubleshooting](Troubleshooting)
