@@ -7,7 +7,7 @@ The following constraints have been placed on the system
 | Constraint | Architectural impacts |
 |----|----|
 | The system must only use open source technologies | The technologies chosen should be open source and suitable for deployment in a Linux production environment to ensure that there are not any ongoing licensing costs. |
-| The system should use technologies that can be maintained by the SCD | Due to high staff turnover and the existing nature of the scientific computing cloud infrastructure, where possible we should use existing technologies/frameworks to ease maintenance - failing that we should use technologies they know how to support and only if there is a very good reason should we introduce a new technology. This will constrain the project to primarily use Python. | 
+| The system should use technologies that can be maintained by another team | Where possible we should use well-supported packages with an active community. Using a small number of packages will keep the learning required to on-board with development/support to a minimum. This will constrain the project to primarily use Python. |
 | The development will be done using Scrum | Manual testing effort is limited so we should make as much use of automated tests as possible. |
 | The system should have minimal user interaction | Users may not be skilled Linux users and so we need to make as much of the system automated as possible. This will be achieved by offering a single URL for each group and setting up an automated overnight replication. |
 
@@ -15,10 +15,8 @@ The following constraints have been placed on the system
 
 | Quality | Note |
 |---------|------|
-| Scalability | It is anticipated that multiple groups at CCFE will each need a copy of the system to manage data operations. |
 | Security | The DITTO system will access IRIS's S3 interface using access tokens: these must be kept secure. It may also be necessary to ensure that only authorised users can trigger a manual replication task. |
 | Testability | Given the system will have a number of different components it is important to ensure that each is independently testable to ensure that developers can work independently. |
-| Usability | While the DITTO is a predominantly automated system, it is important that the user experience when using the mounted file share is considered when designing the other parts of the system. |
 | Maintainability | It is hoped that this system will be continually developed and maintained over a period of time. Given this, it is important that the code is developed to all of the appropriate coding standards and that ease of maintenance is considered during development. For example, deployments should be scripted to ensure that configuring system instance is quick. |
 
 ## Engineering Principles
