@@ -21,3 +21,55 @@ Open `ditto_web_api/requirements.txt`. A warning box should appear near the top 
 
 ## Configuration file
 In order to execute the app, a `configuration.ini` file is required in `ditto_web_api/DittoWebApi/`. An example template (`example_configuration.ini`) is supplied which can be copied and edited to contain appropriate values. Once updated, remember to save the file as `configuration.ini`. Set `S3Secure` to `False` for development.
+
+To run the web API on the development VM (see above), use the following settings:
+```
+[Settings]
+LogFolderLocation = /home/vagrant/ditto_web_api/logging
+S3Address = 172.28.129.160:9000
+S3AccessKey = AKIAIOSFODNN7EXAMPLE
+S3SecretKey = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+S3Secure = False
+RootDirectory = /home/vagrant/ditto_web_api/data
+```
+
+## Setting up a development VM
+
+### Locally
+
+The development machine runs inside a vagrant virtual machine. For this you will need to install the following software:
+* [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
+* [Vagrant](https://www.vagrantup.com/)
+
+
+To start the machine navigate to the root of the repo and run
+```
+vagrant up
+```
+> Note the first time it runs it will provision the machine using Ansible, if you need to update the configuration of the machine then you can run `vagrant provision` at a later time as well
+
+To log into the machine you then run
+```
+vagrant ssh
+```
+The code is then mounted in the VM at `~/ditto_web_api` (Note that `~` is equivalent to `/home/vagrant`).
+
+To stop the machine run `vagrant halt`, to destroy the machine `vagrant destroy`.
+
+## Running the web API
+
+### In the IDE
+Open `ditto_web_api/DittoWebApi/main.py` and click on the green triangle to the left of the line
+```
+if __name__ == "__main__":
+```
+
+### On the development VM
+
+Once you have logged into the VM, navigate to the synced directory, activate the virtual environment, and boot up the API:
+```
+[vagrant@localhost ~]$ cd /home/vagrant/ditto_web_api/
+[vagrant@localhost ditto_web_api]$ source venv/bin/activate
+(venv) [vagrant@localhost ditto_web_api]$ PYTHONPATH=./ python DittoWebApi/main.py
+2018-11-01 11:52:04,719 ditto-web-api INFO     Starting DITTO Web API
+```
