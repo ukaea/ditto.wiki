@@ -18,3 +18,6 @@ In *File > Settings*
 2. select *Tools > Python Integrated Tools* in the left-hand pane. Set the *Package requirements file* to be `requirements.txt` (in the `ditto_web_api` directory). Set the *Default test runner* to be `pytest`.
 
 Open `ditto_web_api/requirements.txt`. A warning box should appear near the top of the window informing you that a packages requirements are not satisfied, and prompting you to install them. Follow the link to install them all, and wait until they have installed (progress bar is near the bottom of the window).
+
+## Configuration file
+In order to execute the app, a configuration.ini file is required. An example template is supplied which can be copied and edited to contain appropriate values. Once updated, remember to save the file as configuration.ini.
