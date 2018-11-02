@@ -54,6 +54,11 @@ vagrant ssh
 ```
 The code is then mounted in the VM at `~/ditto_web_api` (Note that `~` is equivalent to `/home/vagrant`).
 
+From `~/ditto_web_api`, the virtual environment must be sourced to run the API or any of the tools:
+```
+source venv/bin/activate
+```
+
 To stop the machine run `vagrant halt`, to destroy the machine `vagrant destroy`.
 
 ## Running the web API
@@ -66,10 +71,14 @@ if __name__ == "__main__":
 
 ### On the development VM
 
-Once you have logged into the VM, navigate to the synced directory, activate the virtual environment, and boot up the API:
+Once you have logged into the VM, navigated to the synced directory, and activated the virtual environment, you can boot up the API with `PYTHONPATH=./ python DittoWebApi/main.py`:
 ```
-[vagrant@localhost ~]$ cd /home/vagrant/ditto_web_api/
-[vagrant@localhost ditto_web_api]$ source venv/bin/activate
 (venv) [vagrant@localhost ditto_web_api]$ PYTHONPATH=./ python DittoWebApi/main.py
 2018-11-01 11:52:04,719 ditto-web-api INFO     Starting DITTO Web API
 ```
+
+## Checking code quality
+
+### On the development VM
+
+Once you have logged into the VM, navigated to the synced directory, and activated the virtual environment, you can run the code analysis with `sh runCodeAnalysis.sh` and the code coverage with `sh runCodeCoverage.sh`.
