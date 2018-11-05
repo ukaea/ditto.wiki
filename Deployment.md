@@ -14,7 +14,6 @@ Options for the `LoggingLevel` are:
 * WARNING
 * INFO
 * DEBUG
-* NOTSET
 
 Upper-case is required.
 
