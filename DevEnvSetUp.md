@@ -22,10 +22,11 @@ Open `ditto_web_api/requirements.txt`. A warning box should appear near the top 
 ## Configuration file
 In order to execute the app, a `configuration.ini` file is required in `ditto_web_api/DittoWebApi/`. An example template (`example_configuration.ini`) is supplied which can be copied and edited to contain appropriate values. Once updated, remember to save the file as `configuration.ini`. Set `S3Secure` to `False` for development.
 
-To run the web API on the development VM (see above), use the following settings:
+To run the web API on the development VM (see above), use the following settings (but set `LoggingLevel` accordingly):
 ```
 [Settings]
 LogFolderLocation = /home/vagrant/ditto_web_api/logging
+LoggingLevel = INFO
 S3Address = 172.28.129.160:9000
 S3AccessKey = AKIAIOSFODNN7EXAMPLE
 S3SecretKey = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
