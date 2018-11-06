@@ -55,7 +55,7 @@ vagrant ssh
 ```
 
 The Minio server should boot up when the VM is first created, but may need restarting on subsequent boots of the VM.
-Check the status of the Minio server with `systemctl status minio`: if it is down then the message returned will include `Active: failed`. To restart it, use the command `systemctl start minio`.
+Check the status of the Minio server with `systemctl status minio`: if it is down then the message returned will include `Active: failed`. To restart it, use the command `sudo systemctl start minio`.
 
 
 The code is then mounted in the VM at `~/ditto_web_api` (Note that `~` is equivalent to `/home/vagrant`).
