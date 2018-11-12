@@ -23,4 +23,4 @@ See [here](https://docs.python.org/3/library/logging.html#logging-levels) for mo
 
 As well as applying the standard s3 naming conventions for buckets, (see [here](https://docs.aws.amazon.com/AmazonS3/latest/dev/BucketRestrictions.html)) the bucket names must start with the prefix `ditto` as specified in the configuration file. This will restrict the creation of all new bucket names to the standard format of `ditto-bucketname`.
 
-*Note prefix `ditto-` must be included in specifying the name when creating a bucket. 
+*Note prefix `ditto-` must be included in the specified name when creating a bucket. 
