@@ -32,6 +32,8 @@ S3AccessKey = AKIAIOSFODNN7EXAMPLE
 S3SecretKey = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 S3Secure = False
 RootDirectory = /home/vagrant/ditto_web_api/data
+BucketStandardisation = ditto
+
 ```
 
 ## Setting up a development VM
