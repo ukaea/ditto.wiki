@@ -5,11 +5,10 @@ A framework has been created in order to run full automated system tests on the 
 
 Alteratively these can be run through the command line by following these steps:
 
-* `vagrant ssh` into the development machine as in _Setting up a Development Environment_
-* `cd ditto_web_api`
+* `vagrant ssh` into the development machine as in [Setting up a Development Environment](DevEnvSetUp)
+* `cd systemTests`
 * `source venv/bin/activate` to activate the python virtual environment (this gives us access to pytest)
-* `cd ../systemTests/test-scenarios`
-* `pytest` - this runs pytest in the currently selected directory
+* `pytest test-scenarios` - this runs pytest in the selected directory
 
 Test Structure
 --------------
@@ -20,7 +19,7 @@ The test framework can be found in ditto/systemTests. The individual test files 
 * When steps cause the action/feature that is being tested
 * Then steps assess the consequences of the action
 
-A good explanation of this approach can be found [**here**](http://pythontesting.net/strategy/given-when-then-2/). Asserts can be included in every level but may be typically most frequent in then steps.
+A good explanation of this approach can be found [here](http://pythontesting.net/strategy/given-when-then-2/). Asserts can be included in every level but may be typically most frequent in then steps.
 
 An example test file from the gridftp_acl_plugin repo demonstrates this structure. The class inherits from the BaseSystemTest class in the context<span>.</span>py file. The method must have the "test_" prefix in order to be detected by pytest:
 
