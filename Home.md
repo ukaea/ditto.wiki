@@ -6,5 +6,6 @@ This wiki contains all the information describing the Data for IRIS Transport TO
 * [Development Environment Set Up](https://github.com/ukaea/ditto/wiki/DevEnvSetUp)
 * [Testing Strategy](https://github.com/ukaea/ditto/wiki/Testing-Strategy)
 * [Setting up Automated System Tests](https://github.com/ukaea/ditto/wiki/Automated-System-Tests)
+* [Deployment](https://github.com/ukaea/ditto/wiki/Deployment)
 * [Maintenance](https://github.com/ukaea/ditto/wiki/Maintenance)
 * [Troubleshooting](https://github.com/ukaea/ditto/wiki/Troubleshooting)
