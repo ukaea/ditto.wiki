@@ -2,6 +2,7 @@
 - [Architecture](Architecture)
 - [Architectural Background](Architectural-Background)
 - [Setting up a Development Environment](DevEnvSetUp)
+- [Developer Workflow](Developer-Workflow)
 - [Testing Strategy](Testing-Strategy)
 - [Setting up Automated System Tests](Automated-System-Tests)
 - [Deployment](Deployment)
