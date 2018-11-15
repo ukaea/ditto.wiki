@@ -53,4 +53,4 @@ Branching Strategy
 Code Development and Testing
 ----------------------------
 
-Development of code should be done using best practices and resulting code should follow [PEP-8](https://www.python.org/dev/peps/pep-0008/) guidelines. Unit-tests should be developed wherever possible with high coverage across the scripts. There is a segment `Checking code quality` in the [setting up a development environment](https://github.com/ukaea/ditto/wiki/DevEnvSetUp) page with instructions on how to check the quality of the code and the coverage of tests. 
+Development of code should be done using best practices and resulting code should follow [PEP-8](https://www.python.org/dev/peps/pep-0008/) guidelines. Unit-tests should be developed wherever possible with high coverage across the scripts. There is a segment [Checking code quality](https://github.com/ukaea/ditto/wiki/DevEnvSetUp#Checking-Code-Quality) in the [setting up a development environment](https://github.com/ukaea/ditto/wiki/DevEnvSetUp) page with instructions on how to check the quality of the code and the coverage of tests. 
