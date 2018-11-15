@@ -49,6 +49,8 @@ Before approving, a reviewer should:
 Branching Strategy
 ------------------
 
+When working on a feature, a branch should be created from master and development carried out on the branch. Branch names should be constructed to be informative of the development on the branch by using the construct ``feature/{insert general name of story}-#{story number}``. 
+
 
 Code Development and Testing
 ----------------------------
