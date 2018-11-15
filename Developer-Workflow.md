@@ -1,31 +1,31 @@
 Workflow
 --------
 
-#. Select a story from the waffle board.
-#. Pull the latest version of the ``master`` branch
-#. Create a branch from there called ``feature/{insert general name of story}-#{story number}``
-#. Put the story into ``In Progress`` on the waffle board
-#. Repeatedly during development:
+1. Select a story from the GitHub projects board.
+2. Pull the latest version of the ``master`` branch
+3. Create a branch from there called ``feature/{insert general name of story}-#{story number}``
+4. Put the story into ``In Progress`` on the GitHub projects board
+5. Repeatedly during development:
   
-   #. Develop code/write tests
-   #. Ensure all tests pass
-   #. Run linter and fix issues
-   #. Commit
-   #. (optionally) push to ``origin``
+   * Develop code/write tests
+   * Ensure all tests pass
+   * Run linter and fix issues
+   * Commit
+   * (optionally) push to ``origin``
 
-#. Merge ``origin/master`` into your feature branch.
-#. Run unit tests
-#. Check impact on coverage
-#. Run system tests
-#. Push to ``origin``
-#. Make a pull request
-#. Put the story into ``Review`` on the waffle board
-#. Get the pull request reviewed
-#. Wait for the automated build on Travis
-#. Once a pull request is approved then it can be merged back into ``origin/master``
-#. Move the story to ``Review complete``
-#. Wait for the merge build to complete on Travis
-#. Move the story to ``Done``
+6. Merge ``origin/master`` into your feature branch.
+7. Run unit tests
+8. Check impact on coverage
+9. Run system tests
+10. Push to ``origin``
+11. Make a pull request
+12. Put the story into ``Review`` on the GitHub projects board
+13. Get the pull request reviewed
+14. Wait for the automated build on Travis
+15. Once a pull request is approved then it can be merged back into ``origin/master``
+16. Move the story to ``Review complete``
+17. Wait for the merge build to complete on Travis
+18. Move the story to ``Done``
 
 Pull Request Procedure
 ----------------------
@@ -33,7 +33,7 @@ Pull Request Procedure
 When a branch is ready to be merged back in then you should create a pull request in GitHub. The description should contain:
 
 - A general description of the changes in the pull request
-- A link for waffle to connect the PR to the issue (``connect to #{issue number}``)
+- A link for GitHub projects bard to connect the PR to the issue (``connect to #{issue number}``)
 - A method for testing the changes, particularly if they are visual in nature (e.g. describe which StoryBook story to look at or which url to visit). You may also want to consider adding a screenshot of the changes.
 
 **If this is your first time reviewing then you will need a development environment set up first, see** :ref:`Setting up a Development Environment`
