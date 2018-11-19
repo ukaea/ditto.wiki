@@ -10,3 +10,4 @@ This wiki contains all the information describing the Data for IRIS Transport TO
 * [Deployment](https://github.com/ukaea/ditto/wiki/Deployment)
 * [Maintenance](https://github.com/ukaea/ditto/wiki/Maintenance)
 * [Troubleshooting](https://github.com/ukaea/ditto/wiki/Troubleshooting)
+* [User Guide](https://github.com/ukaea/ditto/wiki/User-Guide)
