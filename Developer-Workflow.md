@@ -49,7 +49,7 @@ Before approving, a reviewer should:
 Branching Strategy
 ------------------
 
-When working on a feature, a branch should be created from master and development carried out on the branch. Branch names should be constructed to be informative of the development on the branch by using the construct ``feature/{insert general name of story}-#{story number}``. 
+When working on a feature, a branch should be created from master and development carried out on the branch. Branch names should be constructed to be informative of the development on the branch by using the construct ``feature/{insert general name of story}-#{story number}``. Each branch should focus on a small singular feature and not contain changes to more files than is necessary for the development of the feature.  Any updates to the master branch should be merged into your branch before requesting a pull request. Once development on the branch has been completed, a pull request should be submitted to merge the branch back into the master. Each pull request must receive at least one review and any conflicts resolved before a merge will be allowed.  
 
 
 Code Development and Testing
