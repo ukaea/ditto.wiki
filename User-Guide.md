@@ -2,8 +2,6 @@
 
 The primary aim of the Data for IRIS Transport TOol (DITTO) is to facilitate replication of experiment data from research site to another.
 
-## Getting started
-
 ## Submitting a request
 |Functionality|Handler|Request|Input|Output|
 |---|---|---|---|---|
