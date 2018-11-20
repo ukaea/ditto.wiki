@@ -24,7 +24,7 @@ The thin layer around the web API will be responsible for providing routes and d
 The internal data service accesses (read-only) the permitted directories of local file system.
 
 ### External data service
-The external data service wraps the Minio SDK, passing in the required credentials and handling errors.
+The external data service wraps the Boto SDK, passing in the required credentials and handling errors.
 
 ### Data replication service
 The Data replication service co-ordinates the activities of the Internal and External data services, in line with the precise requirements of the operation (whether or not to update modified files, etc).
@@ -40,14 +40,14 @@ The technology stack selection has been based on the principles of:
 *   Using technology SCD already supports
 *   Selecting modern, well supported frameworks to ensure long term sustainability (within the bounds of the previous principle)
 
-DITTO is a Python web API using the Tornado framework that connects to the S3 interface using Minio.
+DITTO is a Python web API using the Tornado framework that connects to the S3 interface using Boto.
 
 ### Languages
 * [Python 3](https://www.python.org/)
 
 ### Frameworks
 * [Tornado](https://www.tornadoweb.org/en/stable/) - web API framework in Python
-* [Minio](https://github.com/minio/minio-py) - S3 client framework in Python
+* [Boto](http://boto.cloudhackers.com/en/latest/) - S3 client framework in Python
 * [PyTest](https://docs.pytest.org/en/latest/) - testing framework for Python and Tornado
 
 ## Quality
