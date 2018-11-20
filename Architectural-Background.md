@@ -9,7 +9,6 @@ The following constraints have been placed on the system
 | The system must only use open source technologies | The technologies chosen should be open source and suitable for deployment in a Linux production environment to ensure that there are not any ongoing licensing costs. |
 | The system should use technologies that can be maintained by another team | Where possible we should use well-supported packages with an active community. Using a small number of packages will keep the learning required to on-board with development/support to a minimum. This will constrain the project to primarily use Python. |
 | The development will be done using Scrum | Manual testing effort is limited so we should make as much use of automated tests as possible. |
-| The system should have minimal user interaction | Users may not be skilled Linux users and so we need to make as much of the system automated as possible. This will be achieved by offering a single URL for each group and setting up an automated overnight replication. |
 
 ## System Qualities
 
