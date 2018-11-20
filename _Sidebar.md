@@ -1,6 +1,7 @@
 - [Home](Home)
 - [Architecture](Architecture)
 - [Architectural Background](Architectural-Background)
+- [Architectural Decision Record](ArchitecturalDecisionRecord)
 - [Setting up a Development Environment](DevEnvSetUp)
 - [Testing Strategy](Testing-Strategy)
 - [Setting up Automated System Tests](Automated-System-Tests)
