@@ -59,6 +59,7 @@ vagrant ssh
 The Minio server should boot up when the VM is first created, but may need restarting on subsequent boots of the VM.
 Check the status of the Minio server with `systemctl status minio`: if it is down then the message returned will include `Active: failed`. To restart it, use the command `sudo systemctl start minio`.
 
+The Minio server has a browser view at `172.28.129.160:9000`. The IP address is set in the [Vagrantfile](https://github.com/ukaea/ditto/blob/master/Vagrantfile) and the port is the Minio default.
 
 The code is then mounted in the VM at `~/ditto_web_api` (Note that `~` is equivalent to `/home/vagrant`).
 
@@ -84,6 +85,8 @@ Once you have logged into the VM, navigated to the synced directory, and activat
 (venv) [vagrant@localhost ditto_web_api]$ PYTHONPATH=./ python DittoWebApi/main.py
 2018-11-01 11:52:04,719 ditto-web-api INFO     Starting DITTO Web API
 ```
+
+The DITTO API is listening on `172.28.129.160:8888`. The IP address is set in the [Vagrantfile](https://github.com/ukaea/ditto/blob/master/Vagrantfile) and the port in the [DittoWebApi main file](https://github.com/ukaea/ditto/blob/master/ditto_web_api/DittoWebApi/main.py).
 
 ## Checking code quality
 
