@@ -43,7 +43,7 @@ The technology stack selection has been based on the principles of:
 DITTO is a Python web API using the Tornado framework that connects to the S3 interface using Boto.
 
 ### Languages
-* [Python 3](https://www.python.org/)
+* [Python 3](https://www.python.org/) - Python 3.6 or later is required
 
 ### Frameworks
 * [Tornado](https://www.tornadoweb.org/en/stable/) - web API framework in Python
