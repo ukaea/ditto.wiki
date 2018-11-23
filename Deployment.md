@@ -1,5 +1,8 @@
 # DITTO Deployment
 
+## Version number
+GitHub tag
+
 ## Configuration
 **Never commit your configuration file to GitHub.**
 
