@@ -1,14 +1,12 @@
 # Summary
 This wiki contains all the information describing the Data for IRIS Transport TOol (DITTO) and how to set up, develop and maintain it.
 
-* [Architecture](https://github.com/ukaea/ditto/wiki/Architecture)
-* [Architectural Background](https://github.com/ukaea/ditto/wiki/Architectural-Background)
-* [Architectural Decision Record](ArchitecturalDecisionRecord)
-* [Development Environment Set Up](https://github.com/ukaea/ditto/wiki/DevEnvSetUp)
-* [Developer Workflow](https://github.com/ukaea/ditto/wiki/Developer-Workflow)
-* [Testing Strategy](https://github.com/ukaea/ditto/wiki/Testing-Strategy)
-* [Setting up Automated System Tests](https://github.com/ukaea/ditto/wiki/Automated-System-Tests)
-* [Deployment](https://github.com/ukaea/ditto/wiki/Deployment)
-* [Maintenance](https://github.com/ukaea/ditto/wiki/Maintenance)
-* [Troubleshooting](https://github.com/ukaea/ditto/wiki/Troubleshooting)
-* [User Guide](https://github.com/ukaea/ditto/wiki/User-Guide)
+Navigate around this wiki using the sidebar on the right-hand side of the screen.
+
+## Updating this wiki
+
+To update this wiki, clone the repository locally as you would any GitHub repository.
+
+Markdown files can be edited using a standard text editor, or one that supports Markdown preview (such as [Atom](https://atom.io/) with the [Markdown Preview package](https://atom.io/packages/markdown-preview)).
+
+Images should be edited using [draw.io](https://www.draw.io/), either in the browser or (preferably) using the freely downloadable standalone tool for your operating system.
