@@ -6,6 +6,7 @@ A framework has been created in order to run full automated system tests on the 
 Alteratively these can be run through the command line by following these steps:
 
 * `vagrant ssh` into the development machine as in [Setting up a Development Environment](DevEnvSetUp)
+* `mkdir /usr/tmp/data` (if there is not already a /usr/tmp/data folder)
 * `cd systemTests`
 * `source venv/bin/activate` to activate the python virtual environment (this gives us access to pytest)
 * `pytest test-scenarios` - this runs pytest in the selected directory
