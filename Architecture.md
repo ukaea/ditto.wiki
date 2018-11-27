@@ -2,7 +2,7 @@
 
 ## Context
 
-![DITTO context](images/ArchitectureContext.png)
+![DITTO context](images/Architecture-Context.png)
 
 The primary aim of the Data for IRIS Transport TOol (DITTO) is to facilitate replication of experiment data from research site to another.
 
@@ -10,15 +10,17 @@ The primary aim of the Data for IRIS Transport TOol (DITTO) is to facilitate rep
 
 Each research team using DITTO will have its own deployment of the tool. This simplifies the **Data security** aspects (see below) of the system.
 
-## Components
-
-![DITTO Components](images/ArchitectureComponents.png)
+![DITTO Containers](images/Architecture-Containers.png)
 
 DITTO will consist of several main components to separate the concerns:
 
 ### Web API routing (handlers)
 
 The thin layer around the web API will be responsible for providing routes and directing requests to the appropriate services inside the web API.
+
+### Security service
+
+
 
 ### Internal data service
 The internal data service accesses (read-only) the permitted directories of local file system.
@@ -31,6 +33,10 @@ The Data replication service co-ordinates the activities of the Internal and Ext
 
 ### Logging and monitoring service
 The logging and monitoring service will be responsible for proving a generic logging mechanism to the rest of the web API as well as a way to gather metrics about the system.
+
+## Components
+
+
 
 ## Technologies
 
