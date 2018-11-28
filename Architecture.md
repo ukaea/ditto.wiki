@@ -22,6 +22,14 @@ The thin layer around the web API will be responsible for providing routes and d
 
 The security service interacts with the local security system to confirm user credentials and group membership.
 
+See [Data Security](Data-Security) for more information.
+
+### Bucket settings service
+
+Each bucket managed by DITTO has a local root directory associated with it, and a group or groups of users who are permitted to interact with it. The bucket settings service is responsible for keeping track of this.
+
+See [Data Security](Data-Security) for more information.
+
 ### Internal data service
 The internal data service accesses (read-only) the permitted directories of local file system.
 
