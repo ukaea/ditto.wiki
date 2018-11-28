@@ -27,13 +27,14 @@ To run the web API on the development VM (see above), use the following settings
 [Settings]
 LogFolderLocation = /home/vagrant/ditto_web_api/logging
 LoggingLevel = INFO
-S3Address = 172.28.129.160:9000
+ApplicationPort = 8888
+S3Host = 172.28.129.160
+S3Port = 9000
 S3AccessKey = AKIAIOSFODNN7EXAMPLE
 S3SecretKey = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 S3Secure = False
 RootDirectory = /home/vagrant/ditto_web_api/data
 BucketStandardisation = ditto
-
 ```
 
 ## Setting up a development VM
