@@ -30,11 +30,8 @@ Each bucket managed by DITTO has a local root directory associated with it, and 
 
 See [Data Security](Data-Security) for more information.
 
-### Archiver
-The archiver is passed information about transfers performed using ditto and converts this information to meta-data. The archiver writes this meta-data to .ditto_archived files (invisible to the internal data service) that are updated with each transfer.
-
 ### Internal data service
-The internal data service accesses (read-only) the permitted directories of local file system. 
+The internal data service accesses (read-only) the permitted directories of local file system. Embedded in the internal data services is an archiver that is passed information about transfers performed using ditto and converts this information into meta-data. The archiver writes this meta-data to .ditto_archived files (invisible to the rest of the internal data service) that are updated with each transfer.
 
 ### External data service
 The external data service wraps the Boto SDK, passing in the required credentials and handling errors.
