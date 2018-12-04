@@ -28,3 +28,15 @@ For each bucket on the S3 storage, there are settings associated with it:
 
 * A root directory on the local data storage. Only files inside this directory or its subdirectories (recursive) may be uploaded to the corresponding S3 bucket.
 * A user group or list of user groups. Only users belonging to one of the groups for a bucket may interact with it.
+
+An example of `ditto/ditto_web_api/DittoWebApi/bucket_settings.ini` for development purposes:
+
+```
+[ditto-example1]
+groups = group1
+root = /usr/tmp/data1
+
+[ditto-example2]
+groups = group1, group2
+root = /usr/tmp/data2
+```
