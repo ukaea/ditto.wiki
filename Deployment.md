@@ -17,7 +17,7 @@ __version__ = '1.2.3-4-sha123abc'
 
 
 ### Building the wheel
-From within `ditto_web_api`, run:
+From within `ditto_web_api`, source the virtual environment and run:
 ```
 ./build_package.sh
 ```
