@@ -76,20 +76,20 @@ To stop the machine run `vagrant halt`, to destroy the machine `vagrant destroy`
 ## Running the web API
 
 ### In the IDE
-Open `ditto_web_api/DittoWebApi/main.py` and click on the green triangle to the left of the line
+Open `ditto_web_api/DittoWebApi/run_ditto.py` and click on the green triangle to the left of the line
 ```
 if __name__ == "__main__":
 ```
 
 ### On the development VM
 
-Once you have logged into the VM, navigated to the synced directory, and activated the virtual environment, you can boot up the API with `PYTHONPATH=./ python DittoWebApi/main.py`:
+Once you have logged into the VM, navigated to the synced directory, and activated the virtual environment, you can boot up the API with `PYTHONPATH=./ python DittoWebApi/run_ditto.py`:
 ```
-(venv) [vagrant@localhost ditto_web_api]$ PYTHONPATH=./ python DittoWebApi/main.py
+(venv) [vagrant@localhost ditto_web_api]$ PYTHONPATH=./ python DittoWebApi/run_ditto.py
 2018-11-01 11:52:04,719 ditto-web-api INFO     Starting DITTO Web API
 ```
 
-The DITTO API is listening on `172.28.129.160:8888`. The IP address is set in the [Vagrantfile](https://github.com/ukaea/ditto/blob/master/Vagrantfile) and the port in the [DittoWebApi main file](https://github.com/ukaea/ditto/blob/master/ditto_web_api/DittoWebApi/main.py).
+The DITTO API is listening on `172.28.129.160:8888`. The IP address is set in the [Vagrantfile](https://github.com/ukaea/ditto/blob/master/Vagrantfile) and the port in the [DittoWebApi run file](https://github.com/ukaea/ditto/blob/master/ditto_web_api/DittoWebApi/run_ditto.py).
 
 ## Checking code quality
 
