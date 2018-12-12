@@ -34,7 +34,6 @@ S3Port = 9000
 S3AccessKey = AKIAIOSFODNN7EXAMPLE
 S3SecretKey = wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
 S3Secure = False
-RootDirectory = /home/vagrant/ditto_web_api/data
 BucketStandardisation = ditto
 ArchiveFileName = .ditto_archived
 ```
