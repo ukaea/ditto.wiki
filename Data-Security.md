@@ -26,7 +26,8 @@ Note that to aid development messages are logged by `ConfigSecurityService` that
 
 For each bucket on the S3 storage, there are settings associated with it:
 
-* A root directory on the local data storage. Only files inside this directory or its subdirectories (recursive) may be uploaded to the corresponding S3 bucket.
+* A root data directory on the local data storage. Only files inside this directory or its subdirectories (recursive) may be uploaded to the corresponding S3 bucket.
+* An optional archive root directory. When files are transferred, a corresponding directory structure of archive files is formed from the specified root. Each directory directly containing files will be included in the new tree containing an archive file showing the transfer of its files. If this setting is missing then the data root directory is taken as a default value.
 * A user group or list of user groups. Only users belonging to one of the groups for a bucket may interact with it.
 
 An example of `ditto/ditto_web_api/DittoWebApi/bucket_settings.ini` for development purposes:
@@ -34,9 +35,10 @@ An example of `ditto/ditto_web_api/DittoWebApi/bucket_settings.ini` for developm
 ```
 [ditto-example1]
 groups = group1
-root = /usr/tmp/data1
+data_root = /usr/tmp/data1
 
 [ditto-example2]
 groups = group1, group2
-root = /usr/tmp/data2
+archive_root = /usr/tmp/archive
+data_root = /usr/tmp/data2
 ```
