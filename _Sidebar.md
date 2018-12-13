@@ -9,6 +9,7 @@
 - [Developer Workflow](Developer-Workflow)
 - [Testing Strategy](Testing-Strategy)
 - [Setting up Automated System Tests](Automated-System-Tests)
+- [Performance](Performance)
 - [Deployment](Deployment)
 - [Maintenance](Maintenance)
 - [Troubleshooting](Troubleshooting)
