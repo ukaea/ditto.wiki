@@ -9,7 +9,7 @@ Ensure that the git code base has an up-to-date tag of the form #.#.# (e.g. 1.2.
 ```
 > This must be done outside the virtual machine (the `.git` folder is not mounted, so the git describe command doesn't recognise the code mounted in the VM as a git repository).
 
-This will generate a `version.py` file inside the ditt_web_api folder with the contents
+This will generate a `version.py` file inside the `DittoWebApi` folder with the contents
 ```
 __version__ = '1.2.3-4-sha123abc'
 ```
@@ -17,7 +17,11 @@ __version__ = '1.2.3-4-sha123abc'
 
 
 ### Building the wheel
-From within `ditto_web_api`, source the virtual environment and run:
+From within `ditto_web_api`, source the virtual environment
+* Unix `source venv/bin/activate`
+* Windows `source venv/Scripts/activate`
+
+Then run:
 ```
 ./build_package.sh
 ```
